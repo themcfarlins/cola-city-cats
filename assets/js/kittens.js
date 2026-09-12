@@ -4,8 +4,8 @@ window.kittens = [
     "name": "Red",
     "sex": "Male",
     "collar": "Red collar",
-    "status": "Available",
-    "price": "$950",
+    "status": "Reserved",
+    "price": "",
     "photo": "Red16.jpeg",
     "description": ""
   },
@@ -15,7 +15,7 @@ window.kittens = [
     "sex": "Male",
     "collar": "Yellow collar",
     "status": "Available",
-    "price": "$950",
+    "price": "$875",
     "photo": "yellow16.jpeg",
     "description": ""
   },
@@ -34,8 +34,8 @@ window.kittens = [
     "name": "Green",
     "sex": "Male",
     "collar": "Green collar",
-    "status": "Available",
-    "price": "$950",
+    "status": "Reserved",
+    "price": "",
     "photo": "green16.jpeg",
     "description": ""
   },
@@ -45,7 +45,7 @@ window.kittens = [
     "sex": "Male",
     "collar": "Gray collar",
     "status": "Available",
-    "price": "$950",
+    "price": "$875",
     "photo": "gray16.jpeg",
     "description": ""
   },
@@ -54,8 +54,8 @@ window.kittens = [
     "name": "Purple",
     "sex": "Female",
     "collar": "Purple collar",
-    "status": "Available",
-    "price": "$950",
+    "status": "Adopted",
+    "price": "",
     "photo": "purple16.jpeg",
     "description": ""
   }
