@@ -18,7 +18,7 @@ function renderKittens() {
             <div>
               <h3 class="kitten-name">${k.name}</h3>
               <div class="kitten-meta">
-                ${k.sex} • ${k.collar} • Born May 9, 2026
+                ${k.sex} • ${k.collar} • Born October 9, 2026
               </div>
             </div>
 
