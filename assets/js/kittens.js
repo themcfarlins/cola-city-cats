@@ -12,7 +12,7 @@ window.kittens = [
   {
     "id": "yellow",
     "name": "Yellow",
-    "sex": "Male",
+    "sex": "Female",
     "collar": "Yellow collar",
     "status": "Available",
     "price": "$800",
